@@ -219,6 +219,50 @@
       "ingreso": 26647008,
       "roi": 12.48,
       "costoMin": 1899
+    },
+    {
+      "fecha": "2026-11-26",
+      "fechaShort": "26 Nov",
+      "consumo": 1869054,
+      "minutos": 95103,
+      "leads": 1233,
+      "ventas": 193,
+      "ingreso": 26105952,
+      "roi": 13.97,
+      "costoMin": 1516
+    },
+    {
+      "fecha": "2026-11-27",
+      "fechaShort": "27 Nov",
+      "consumo": 2549029,
+      "minutos": 129797,
+      "leads": 1115,
+      "ventas": 178,
+      "ingreso": 24076992,
+      "roi": 9.45,
+      "costoMin": 2286
+    },
+    {
+      "fecha": "2026-11-28",
+      "fechaShort": "28 Nov",
+      "consumo": 2052837,
+      "minutos": 104955,
+      "leads": 895,
+      "ventas": 164,
+      "ingreso": 22183296,
+      "roi": 10.81,
+      "costoMin": 2294
+    },
+    {
+      "fecha": "2026-11-29",
+      "fechaShort": "29 Nov",
+      "consumo": 1781680,
+      "minutos": 91280,
+      "leads": 759,
+      "ventas": 117,
+      "ingreso": 15825888,
+      "roi": 8.88,
+      "costoMin": 2347
     }
   ],
   "providerData": [
@@ -321,40 +365,60 @@
       "fecha": "25 Nov",
       "bestvoiper": 834615,
       "chock": 1299800
+    },
+    {
+      "fecha": "26 Nov",
+      "bestvoiper": 1007414,
+      "chock": 861640
+    },
+    {
+      "fecha": "27 Nov",
+      "bestvoiper": 891529,
+      "chock": 1657500
+    },
+    {
+      "fecha": "28 Nov",
+      "bestvoiper": 879257,
+      "chock": 1173580
+    },
+    {
+      "fecha": "29 Nov",
+      "bestvoiper": 835024,
+      "chock": 946656
     }
   ],
   "totals": {
-    "consumo": 38882537,
-    "proyInversion": 46659044,
-    "leads": 20935,
-    "costoLead": 1857,
-    "ventas": 3402,
-    "ingreso": 460168128,
+    "consumo": 43300620,
+    "proyInversion": 43300620,
+    "leads": 24937,
+    "costoLead": 1736,
+    "ventas": 4054,
+    "ingreso": 548360256,
     "agentes": 40,
     "fte": 40,
-    "facturaxFTE": 11504203.2,
-    "roi": 11.83,
-    "efectividad": 16.25,
-    "proyConsumo": 46659044.400000006,
+    "facturaxFTE": 13709006.4,
+    "roi": 12.66,
+    "efectividad": 16.26,
+    "proyConsumo": 47135137,
     "diasLaborales": 24,
-    "diasTranscurridos": 20,
-    "ventasActivasBlaster": 2318,
-    "ventasActivasDigital": 1150,
+    "diasTranscurridos": 24,
+    "ventasActivasBlaster": 2487,
+    "ventasActivasDigital": 1252,
     "tiposActivasBlaster": {
-      "Migracion": 48,
-      "Portabilidad": 2270
+      "Migracion": 55,
+      "Portabilidad": 2432
     },
     "tiposActivasDigital": {
-      "Migracion": 47,
-      "Portabilidad": 1103
+      "Migracion": 51,
+      "Portabilidad": 1201
     },
     "tiposCreadasBlaster": {
-      "Migracion": 49,
-      "Portabilidad": 3240
+      "Migracion": 59,
+      "Portabilidad": 3830
     },
     "tiposCreadasDigital": {
-      "Migracion": 49,
-      "Portabilidad": 1525
+      "Migracion": 58,
+      "Portabilidad": 1844
     }
   },
   "digitalData": [
@@ -621,54 +685,54 @@
     {
       "fecha": "2026-11-26",
       "fechaShort": "26 Nov",
-      "inversion": 0,
-      "mensajes": 0,
-      "leads": 0,
-      "ventas": 0,
-      "ingreso": 0,
-      "roi": 0,
-      "cpl": 0,
-      "metaLeads": 0,
-      "agentes": 0
+      "inversion": 603638,
+      "mensajes": 172468,
+      "leads": 186,
+      "ventas": 49,
+      "ingreso": 6627936,
+      "roi": 10.98,
+      "cpl": 3245,
+      "metaLeads": 275,
+      "agentes": 11
     },
     {
       "fecha": "2026-11-27",
       "fechaShort": "27 Nov",
-      "inversion": 0,
-      "mensajes": 0,
-      "leads": 0,
-      "ventas": 0,
-      "ingreso": 0,
-      "roi": 0,
-      "cpl": 0,
-      "metaLeads": 0,
-      "agentes": 0
+      "inversion": 758691.5,
+      "mensajes": 216769,
+      "leads": 263,
+      "ventas": 47,
+      "ingreso": 6357408,
+      "roi": 8.38,
+      "cpl": 2885,
+      "metaLeads": 300,
+      "agentes": 12
     },
     {
       "fecha": "2026-11-28",
       "fechaShort": "28 Nov",
-      "inversion": 0,
-      "mensajes": 0,
-      "leads": 0,
-      "ventas": 0,
-      "ingreso": 0,
-      "roi": 0,
-      "cpl": 0,
-      "metaLeads": 0,
-      "agentes": 0
+      "inversion": 816354,
+      "mensajes": 233244,
+      "leads": 218,
+      "ventas": 26,
+      "ingreso": 3516864,
+      "roi": 4.31,
+      "cpl": 3745,
+      "metaLeads": 375,
+      "agentes": 15
     },
     {
       "fecha": "2026-11-29",
       "fechaShort": "29 Nov",
-      "inversion": 0,
-      "mensajes": 0,
-      "leads": 0,
-      "ventas": 0,
-      "ingreso": 0,
-      "roi": 0,
-      "cpl": 0,
-      "metaLeads": 0,
-      "agentes": 0
+      "inversion": 700000,
+      "mensajes": 200000,
+      "leads": 327,
+      "ventas": 49,
+      "ingreso": 6627936,
+      "roi": 9.47,
+      "cpl": 2141,
+      "metaLeads": 250,
+      "agentes": 10
     },
     {
       "fecha": "2026-11-30",
