@@ -263,6 +263,17 @@
       "ingreso": 15825888,
       "roi": 8.88,
       "costoMin": 2347
+    },
+    {
+      "fecha": "2026-11-30",
+      "fechaShort": "30 Nov",
+      "consumo": 2362631,
+      "minutos": 124419,
+      "leads": 1203,
+      "ventas": 231,
+      "ingreso": 31245984,
+      "roi": 13.23,
+      "costoMin": 1964
     }
   ],
   "providerData": [
@@ -385,40 +396,45 @@
       "fecha": "29 Nov",
       "bestvoiper": 835024,
       "chock": 946656
+    },
+    {
+      "fecha": "30 Nov",
+      "bestvoiper": 389371,
+      "chock": 1973260
     }
   ],
   "totals": {
     "consumo": 43300620,
-    "proyInversion": 43300620,
-    "leads": 24937,
-    "costoLead": 1736,
-    "ventas": 4054,
-    "ingreso": 548360256,
+    "proyInversion": 41568595,
+    "leads": 26140,
+    "costoLead": 1656,
+    "ventas": 4285,
+    "ingreso": 579606240,
     "agentes": 40,
     "fte": 40,
-    "facturaxFTE": 13709006.4,
-    "roi": 12.66,
-    "efectividad": 16.26,
-    "proyConsumo": 47135137,
+    "facturaxFTE": 14490156,
+    "roi": 13.39,
+    "efectividad": 16.39,
+    "proyConsumo": 47517857.28,
     "diasLaborales": 24,
-    "diasTranscurridos": 24,
-    "ventasActivasBlaster": 2487,
-    "ventasActivasDigital": 1252,
+    "diasTranscurridos": 25,
+    "ventasActivasBlaster": 3194,
+    "ventasActivasDigital": 1584,
     "tiposActivasBlaster": {
-      "Migracion": 55,
-      "Portabilidad": 2432
+      "Migracion": 61,
+      "Portabilidad": 3133
     },
     "tiposActivasDigital": {
-      "Migracion": 51,
-      "Portabilidad": 1201
+      "Migracion": 61,
+      "Portabilidad": 1523
     },
     "tiposCreadasBlaster": {
-      "Migracion": 59,
-      "Portabilidad": 3830
+      "Migracion": 62,
+      "Portabilidad": 4065
     },
     "tiposCreadasDigital": {
-      "Migracion": 58,
-      "Portabilidad": 1844
+      "Migracion": 63,
+      "Portabilidad": 1927
     }
   },
   "digitalData": [
@@ -737,28 +753,15 @@
     {
       "fecha": "2026-11-30",
       "fechaShort": "30 Nov",
-      "inversion": 0,
-      "mensajes": 0,
-      "leads": 0,
-      "ventas": 0,
-      "ingreso": 0,
-      "roi": 0,
-      "cpl": 0,
-      "metaLeads": 0,
-      "agentes": 0
-    },
-    {
-      "fecha": "2026-10-31",
-      "fechaShort": "31 Oct",
-      "inversion": 0,
-      "mensajes": 0,
-      "leads": 0,
-      "ventas": 0,
-      "ingreso": 0,
-      "roi": 0,
-      "cpl": 0,
-      "metaLeads": 0,
-      "agentes": 0
+      "inversion": 679486.5,
+      "mensajes": 194139,
+      "leads": 227,
+      "ventas": 51,
+      "ingreso": 6898464,
+      "roi": 10.15,
+      "cpl": 2993,
+      "metaLeads": 375,
+      "agentes": 15
     }
   ],
   "fileName": "consumo troncales blaster  nov.xlsx"
