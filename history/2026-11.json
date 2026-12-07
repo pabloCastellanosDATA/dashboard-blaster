@@ -1,0 +1,786 @@
+{
+  "key": "2026-11",
+  "label": "Nov 2026",
+  "closedAt": "2026-12-07T18:29:14.162Z",
+  "totals": {
+    "consumo": 43300620,
+    "proyInversion": 41568595,
+    "leads": 26140,
+    "costoLead": 1656,
+    "ventas": 4285,
+    "ingreso": 579606240,
+    "agentes": 40,
+    "fte": 40,
+    "facturaxFTE": 14490156,
+    "roi": 13.39,
+    "efectividad": 16.39,
+    "proyConsumo": 47517857.28,
+    "diasLaborales": 24,
+    "diasTranscurridos": 25,
+    "ventasActivasBlaster": 3194,
+    "ventasActivasDigital": 1584,
+    "tiposActivasBlaster": {
+      "Migracion": 61,
+      "Portabilidad": 3133
+    },
+    "tiposActivasDigital": {
+      "Migracion": 61,
+      "Portabilidad": 1523
+    },
+    "tiposCreadasBlaster": {
+      "Migracion": 62,
+      "Portabilidad": 4065
+    },
+    "tiposCreadasDigital": {
+      "Migracion": 63,
+      "Portabilidad": 1927
+    }
+  },
+  "digitalTotals": {
+    "inversion": 16299657.5,
+    "ingreso": 190586976,
+    "roi": 11.69,
+    "leads": 5339,
+    "ventas": 1409,
+    "cpl": 3053,
+    "mensajes": 4657045
+  },
+  "consolidadoTotals": {
+    "inversion": 59600277.5,
+    "ingreso": 770193216,
+    "margen": 710592938.5,
+    "roi": 12.92,
+    "ventasActivas": 4778
+  },
+  "dailyData": [
+    {
+      "fecha": "2026-11-03",
+      "fechaShort": "03 Nov",
+      "consumo": 2243835,
+      "minutos": 113365,
+      "leads": 1073,
+      "ventas": 152,
+      "ingreso": 20560128,
+      "roi": 9.16,
+      "costoMin": 2091
+    },
+    {
+      "fecha": "2026-11-04",
+      "fechaShort": "04 Nov",
+      "consumo": 2207905,
+      "minutos": 112557,
+      "leads": 1192,
+      "ventas": 160,
+      "ingreso": 21642240,
+      "roi": 9.8,
+      "costoMin": 1852
+    },
+    {
+      "fecha": "2026-11-05",
+      "fechaShort": "05 Nov",
+      "consumo": 1878177,
+      "minutos": 95706,
+      "leads": 1165,
+      "ventas": 177,
+      "ingreso": 23941728,
+      "roi": 12.75,
+      "costoMin": 1612
+    },
+    {
+      "fecha": "2026-11-06",
+      "fechaShort": "06 Nov",
+      "consumo": 1736287,
+      "minutos": 88365,
+      "leads": 1058,
+      "ventas": 174,
+      "ingreso": 23535936,
+      "roi": 13.56,
+      "costoMin": 1641
+    },
+    {
+      "fecha": "2026-11-07",
+      "fechaShort": "07 Nov",
+      "consumo": 1268804,
+      "minutos": 64830,
+      "leads": 833,
+      "ventas": 138,
+      "ingreso": 18666432,
+      "roi": 14.71,
+      "costoMin": 1523
+    },
+    {
+      "fecha": "2026-11-09",
+      "fechaShort": "09 Nov",
+      "consumo": 1650218,
+      "minutos": 84141,
+      "leads": 1009,
+      "ventas": 193,
+      "ingreso": 26105952,
+      "roi": 15.82,
+      "costoMin": 1635
+    },
+    {
+      "fecha": "2026-11-10",
+      "fechaShort": "10 Nov",
+      "consumo": 1740447,
+      "minutos": 89141,
+      "leads": 1128,
+      "ventas": 183,
+      "ingreso": 24753312,
+      "roi": 14.22,
+      "costoMin": 1543
+    },
+    {
+      "fecha": "2026-11-11",
+      "fechaShort": "11 Nov",
+      "consumo": 1932873,
+      "minutos": 99294,
+      "leads": 973,
+      "ventas": 154,
+      "ingreso": 20830656,
+      "roi": 10.78,
+      "costoMin": 1987
+    },
+    {
+      "fecha": "2026-11-12",
+      "fechaShort": "12 Nov",
+      "consumo": 2033911,
+      "minutos": 104433,
+      "leads": 814,
+      "ventas": 90,
+      "ingreso": 12173760,
+      "roi": 5.99,
+      "costoMin": 2499
+    },
+    {
+      "fecha": "2026-11-13",
+      "fechaShort": "13 Nov",
+      "consumo": 1946220,
+      "minutos": 98962,
+      "leads": 1020,
+      "ventas": 163,
+      "ingreso": 22048032,
+      "roi": 11.33,
+      "costoMin": 1908
+    },
+    {
+      "fecha": "2026-11-14",
+      "fechaShort": "14 Nov",
+      "consumo": 1614537,
+      "minutos": 81980,
+      "leads": 869,
+      "ventas": 150,
+      "ingreso": 20289600,
+      "roi": 12.57,
+      "costoMin": 1858
+    },
+    {
+      "fecha": "2026-11-16",
+      "fechaShort": "16 Nov",
+      "consumo": 1514763,
+      "minutos": 76992,
+      "leads": 830,
+      "ventas": 134,
+      "ingreso": 18125376,
+      "roi": 11.97,
+      "costoMin": 1825
+    },
+    {
+      "fecha": "2026-11-17",
+      "fechaShort": "17 Nov",
+      "consumo": 2219037,
+      "minutos": 112608,
+      "leads": 1098,
+      "ventas": 186,
+      "ingreso": 25159104,
+      "roi": 11.34,
+      "costoMin": 2021
+    },
+    {
+      "fecha": "2026-11-18",
+      "fechaShort": "18 Nov",
+      "consumo": 2052378,
+      "minutos": 104036,
+      "leads": 1144,
+      "ventas": 193,
+      "ingreso": 26105952,
+      "roi": 12.72,
+      "costoMin": 1794
+    },
+    {
+      "fecha": "2026-11-19",
+      "fechaShort": "19 Nov",
+      "consumo": 2043942,
+      "minutos": 103938,
+      "leads": 1168,
+      "ventas": 205,
+      "ingreso": 27729120,
+      "roi": 13.57,
+      "costoMin": 1750
+    },
+    {
+      "fecha": "2026-11-20",
+      "fechaShort": "20 Nov",
+      "consumo": 2190728,
+      "minutos": 111190,
+      "leads": 1238,
+      "ventas": 183,
+      "ingreso": 24753312,
+      "roi": 11.3,
+      "costoMin": 1770
+    },
+    {
+      "fecha": "2026-11-21",
+      "fechaShort": "21 Nov",
+      "consumo": 1540102,
+      "minutos": 78601,
+      "leads": 803,
+      "ventas": 170,
+      "ingreso": 22994880,
+      "roi": 14.93,
+      "costoMin": 1918
+    },
+    {
+      "fecha": "2026-11-23",
+      "fechaShort": "23 Nov",
+      "consumo": 2190532,
+      "minutos": 111742,
+      "leads": 1229,
+      "ventas": 217,
+      "ingreso": 29352288,
+      "roi": 13.4,
+      "costoMin": 1782
+    },
+    {
+      "fecha": "2026-11-24",
+      "fechaShort": "24 Nov",
+      "consumo": 2743426,
+      "minutos": 139087,
+      "leads": 1167,
+      "ventas": 183,
+      "ingreso": 24753312,
+      "roi": 9.02,
+      "costoMin": 2351
+    },
+    {
+      "fecha": "2026-11-25",
+      "fechaShort": "25 Nov",
+      "consumo": 2134415,
+      "minutos": 108917,
+      "leads": 1124,
+      "ventas": 197,
+      "ingreso": 26647008,
+      "roi": 12.48,
+      "costoMin": 1899
+    },
+    {
+      "fecha": "2026-11-26",
+      "fechaShort": "26 Nov",
+      "consumo": 1869054,
+      "minutos": 95103,
+      "leads": 1233,
+      "ventas": 193,
+      "ingreso": 26105952,
+      "roi": 13.97,
+      "costoMin": 1516
+    },
+    {
+      "fecha": "2026-11-27",
+      "fechaShort": "27 Nov",
+      "consumo": 2549029,
+      "minutos": 129797,
+      "leads": 1115,
+      "ventas": 178,
+      "ingreso": 24076992,
+      "roi": 9.45,
+      "costoMin": 2286
+    },
+    {
+      "fecha": "2026-11-28",
+      "fechaShort": "28 Nov",
+      "consumo": 2052837,
+      "minutos": 104955,
+      "leads": 895,
+      "ventas": 164,
+      "ingreso": 22183296,
+      "roi": 10.81,
+      "costoMin": 2294
+    },
+    {
+      "fecha": "2026-11-29",
+      "fechaShort": "29 Nov",
+      "consumo": 1781680,
+      "minutos": 91280,
+      "leads": 759,
+      "ventas": 117,
+      "ingreso": 15825888,
+      "roi": 8.88,
+      "costoMin": 2347
+    },
+    {
+      "fecha": "2026-11-30",
+      "fechaShort": "30 Nov",
+      "consumo": 2362631,
+      "minutos": 124419,
+      "leads": 1203,
+      "ventas": 231,
+      "ingreso": 31245984,
+      "roi": 13.23,
+      "costoMin": 1964
+    }
+  ],
+  "digitalData": [
+    {
+      "fecha": "2026-11-03",
+      "fechaShort": "03 Nov",
+      "inversion": 656705,
+      "mensajes": 187630,
+      "leads": 259,
+      "ventas": 81,
+      "ingreso": 10956384,
+      "roi": 16.68,
+      "cpl": 2536,
+      "metaLeads": 400,
+      "agentes": 16
+    },
+    {
+      "fecha": "2026-11-04",
+      "fechaShort": "04 Nov",
+      "inversion": 730541,
+      "mensajes": 208726,
+      "leads": 194,
+      "ventas": 69,
+      "ingreso": 9333216,
+      "roi": 12.78,
+      "cpl": 3766,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-05",
+      "fechaShort": "05 Nov",
+      "inversion": 792806,
+      "mensajes": 226516,
+      "leads": 248,
+      "ventas": 78,
+      "ingreso": 10550592,
+      "roi": 13.31,
+      "cpl": 3197,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-06",
+      "fechaShort": "06 Nov",
+      "inversion": 657366.5,
+      "mensajes": 187819,
+      "leads": 193,
+      "ventas": 68,
+      "ingreso": 9197952,
+      "roi": 13.99,
+      "cpl": 3406,
+      "metaLeads": 275,
+      "agentes": 11
+    },
+    {
+      "fecha": "2026-11-07",
+      "fechaShort": "07 Nov",
+      "inversion": 530579,
+      "mensajes": 151594,
+      "leads": 174,
+      "ventas": 62,
+      "ingreso": 8386368,
+      "roi": 15.81,
+      "cpl": 3049,
+      "metaLeads": 275,
+      "agentes": 11
+    },
+    {
+      "fecha": "2026-11-09",
+      "fechaShort": "09 Nov",
+      "inversion": 599634,
+      "mensajes": 171324,
+      "leads": 190,
+      "ventas": 91,
+      "ingreso": 12309024,
+      "roi": 20.53,
+      "cpl": 3156,
+      "metaLeads": 350,
+      "agentes": 14
+    },
+    {
+      "fecha": "2026-11-10",
+      "fechaShort": "10 Nov",
+      "inversion": 600733,
+      "mensajes": 171638,
+      "leads": 189,
+      "ventas": 80,
+      "ingreso": 10821120,
+      "roi": 18.01,
+      "cpl": 3178,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-11",
+      "fechaShort": "11 Nov",
+      "inversion": 599837,
+      "mensajes": 171382,
+      "leads": 178,
+      "ventas": 89,
+      "ingreso": 12038496,
+      "roi": 20.07,
+      "cpl": 3370,
+      "metaLeads": 350,
+      "agentes": 14
+    },
+    {
+      "fecha": "2026-11-12",
+      "fechaShort": "12 Nov",
+      "inversion": 651952,
+      "mensajes": 186272,
+      "leads": 209,
+      "ventas": 51,
+      "ingreso": 6898464,
+      "roi": 10.58,
+      "cpl": 3119,
+      "metaLeads": 400,
+      "agentes": 16
+    },
+    {
+      "fecha": "2026-11-13",
+      "fechaShort": "13 Nov",
+      "inversion": 746900,
+      "mensajes": 213400,
+      "leads": 197,
+      "ventas": 73,
+      "ingreso": 9874272,
+      "roi": 13.22,
+      "cpl": 3791,
+      "metaLeads": 400,
+      "agentes": 16
+    },
+    {
+      "fecha": "2026-11-14",
+      "fechaShort": "14 Nov",
+      "inversion": 719281.5,
+      "mensajes": 205509,
+      "leads": 187,
+      "ventas": 78,
+      "ingreso": 10550592,
+      "roi": 14.67,
+      "cpl": 3846,
+      "metaLeads": 275,
+      "agentes": 11
+    },
+    {
+      "fecha": "2026-11-16",
+      "fechaShort": "16 Nov",
+      "inversion": 610284.5,
+      "mensajes": 174367,
+      "leads": 177,
+      "ventas": 31,
+      "ingreso": 4193184,
+      "roi": 6.87,
+      "cpl": 3448,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-17",
+      "fechaShort": "17 Nov",
+      "inversion": 576124.5,
+      "mensajes": 164607,
+      "leads": 196,
+      "ventas": 37,
+      "ingreso": 5004768,
+      "roi": 8.69,
+      "cpl": 2939,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-18",
+      "fechaShort": "18 Nov",
+      "inversion": 443737,
+      "mensajes": 126782,
+      "leads": 189,
+      "ventas": 40,
+      "ingreso": 5410560,
+      "roi": 12.19,
+      "cpl": 2348,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-19",
+      "fechaShort": "19 Nov",
+      "inversion": 720163.5,
+      "mensajes": 205761,
+      "leads": 180,
+      "ventas": 37,
+      "ingreso": 5004768,
+      "roi": 6.95,
+      "cpl": 4001,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-20",
+      "fechaShort": "20 Nov",
+      "inversion": 744492,
+      "mensajes": 212712,
+      "leads": 223,
+      "ventas": 46,
+      "ingreso": 6222144,
+      "roi": 8.36,
+      "cpl": 3339,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-21",
+      "fechaShort": "21 Nov",
+      "inversion": 649505.5,
+      "mensajes": 185573,
+      "leads": 183,
+      "ventas": 32,
+      "ingreso": 4328448,
+      "roi": 6.66,
+      "cpl": 3549,
+      "metaLeads": 350,
+      "agentes": 14
+    },
+    {
+      "fecha": "2026-11-23",
+      "fechaShort": "23 Nov",
+      "inversion": 451122,
+      "mensajes": 128892,
+      "leads": 253,
+      "ventas": 52,
+      "ingreso": 7033728,
+      "roi": 15.59,
+      "cpl": 1783,
+      "metaLeads": 375,
+      "agentes": 15
+    },
+    {
+      "fecha": "2026-11-24",
+      "fechaShort": "24 Nov",
+      "inversion": 593645.5,
+      "mensajes": 169613,
+      "leads": 259,
+      "ventas": 45,
+      "ingreso": 6086880,
+      "roi": 10.25,
+      "cpl": 2292,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-25",
+      "fechaShort": "25 Nov",
+      "inversion": 666078,
+      "mensajes": 190308,
+      "leads": 240,
+      "ventas": 47,
+      "ingreso": 6357408,
+      "roi": 9.54,
+      "cpl": 2775,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-26",
+      "fechaShort": "26 Nov",
+      "inversion": 603638,
+      "mensajes": 172468,
+      "leads": 186,
+      "ventas": 49,
+      "ingreso": 6627936,
+      "roi": 10.98,
+      "cpl": 3245,
+      "metaLeads": 275,
+      "agentes": 11
+    },
+    {
+      "fecha": "2026-11-27",
+      "fechaShort": "27 Nov",
+      "inversion": 758691.5,
+      "mensajes": 216769,
+      "leads": 263,
+      "ventas": 47,
+      "ingreso": 6357408,
+      "roi": 8.38,
+      "cpl": 2885,
+      "metaLeads": 300,
+      "agentes": 12
+    },
+    {
+      "fecha": "2026-11-28",
+      "fechaShort": "28 Nov",
+      "inversion": 816354,
+      "mensajes": 233244,
+      "leads": 218,
+      "ventas": 26,
+      "ingreso": 3516864,
+      "roi": 4.31,
+      "cpl": 3745,
+      "metaLeads": 375,
+      "agentes": 15
+    },
+    {
+      "fecha": "2026-11-29",
+      "fechaShort": "29 Nov",
+      "inversion": 700000,
+      "mensajes": 200000,
+      "leads": 327,
+      "ventas": 49,
+      "ingreso": 6627936,
+      "roi": 9.47,
+      "cpl": 2141,
+      "metaLeads": 250,
+      "agentes": 10
+    },
+    {
+      "fecha": "2026-11-30",
+      "fechaShort": "30 Nov",
+      "inversion": 679486.5,
+      "mensajes": 194139,
+      "leads": 227,
+      "ventas": 51,
+      "ingreso": 6898464,
+      "roi": 10.15,
+      "cpl": 2993,
+      "metaLeads": 375,
+      "agentes": 15
+    }
+  ],
+  "providerData": [
+    {
+      "fecha": "03 Nov",
+      "bestvoiper": 445835,
+      "chock": 1798000
+    },
+    {
+      "fecha": "04 Nov",
+      "bestvoiper": 821665,
+      "chock": 1386240
+    },
+    {
+      "fecha": "05 Nov",
+      "bestvoiper": 683197,
+      "chock": 1194980
+    },
+    {
+      "fecha": "06 Nov",
+      "bestvoiper": 589287,
+      "chock": 1147000
+    },
+    {
+      "fecha": "07 Nov",
+      "bestvoiper": 528144,
+      "chock": 740660
+    },
+    {
+      "fecha": "09 Nov",
+      "bestvoiper": 619498,
+      "chock": 1030720
+    },
+    {
+      "fecha": "10 Nov",
+      "bestvoiper": 805207,
+      "chock": 935240
+    },
+    {
+      "fecha": "11 Nov",
+      "bestvoiper": 1007133,
+      "chock": 925740
+    },
+    {
+      "fecha": "12 Nov",
+      "bestvoiper": 1040231,
+      "chock": 993680
+    },
+    {
+      "fecha": "13 Nov",
+      "bestvoiper": 627720,
+      "chock": 1318500
+    },
+    {
+      "fecha": "14 Nov",
+      "bestvoiper": 476437,
+      "chock": 1138100
+    },
+    {
+      "fecha": "16 Nov",
+      "bestvoiper": 472663,
+      "chock": 1042100
+    },
+    {
+      "fecha": "17 Nov",
+      "bestvoiper": 636737,
+      "chock": 1582300
+    },
+    {
+      "fecha": "18 Nov",
+      "bestvoiper": 538618,
+      "chock": 1513760
+    },
+    {
+      "fecha": "19 Nov",
+      "bestvoiper": 661682,
+      "chock": 1382260
+    },
+    {
+      "fecha": "20 Nov",
+      "bestvoiper": 628588,
+      "chock": 1562140
+    },
+    {
+      "fecha": "21 Nov",
+      "bestvoiper": 606722,
+      "chock": 933380
+    },
+    {
+      "fecha": "23 Nov",
+      "bestvoiper": 842152,
+      "chock": 1348380
+    },
+    {
+      "fecha": "24 Nov",
+      "bestvoiper": 728086,
+      "chock": 2015340
+    },
+    {
+      "fecha": "25 Nov",
+      "bestvoiper": 834615,
+      "chock": 1299800
+    },
+    {
+      "fecha": "26 Nov",
+      "bestvoiper": 1007414,
+      "chock": 861640
+    },
+    {
+      "fecha": "27 Nov",
+      "bestvoiper": 891529,
+      "chock": 1657500
+    },
+    {
+      "fecha": "28 Nov",
+      "bestvoiper": 879257,
+      "chock": 1173580
+    },
+    {
+      "fecha": "29 Nov",
+      "bestvoiper": 835024,
+      "chock": 946656
+    },
+    {
+      "fecha": "30 Nov",
+      "bestvoiper": 389371,
+      "chock": 1973260
+    }
+  ]
+}
