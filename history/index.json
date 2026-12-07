@@ -1,5 +1,60 @@
 [
   {
+    "key": "2026-11",
+    "label": "Nov 2026",
+    "closedAt": "2026-12-07T18:29:14.162Z",
+    "totals": {
+      "consumo": 43300620,
+      "proyInversion": 41568595,
+      "leads": 26140,
+      "costoLead": 1656,
+      "ventas": 4285,
+      "ingreso": 579606240,
+      "agentes": 40,
+      "fte": 40,
+      "facturaxFTE": 14490156,
+      "roi": 13.39,
+      "efectividad": 16.39,
+      "proyConsumo": 47517857.28,
+      "diasLaborales": 24,
+      "diasTranscurridos": 25,
+      "ventasActivasBlaster": 3194,
+      "ventasActivasDigital": 1584,
+      "tiposActivasBlaster": {
+        "Migracion": 61,
+        "Portabilidad": 3133
+      },
+      "tiposActivasDigital": {
+        "Migracion": 61,
+        "Portabilidad": 1523
+      },
+      "tiposCreadasBlaster": {
+        "Migracion": 62,
+        "Portabilidad": 4065
+      },
+      "tiposCreadasDigital": {
+        "Migracion": 63,
+        "Portabilidad": 1927
+      }
+    },
+    "digitalTotals": {
+      "inversion": 16299657.5,
+      "ingreso": 190586976,
+      "roi": 11.69,
+      "leads": 5339,
+      "ventas": 1409,
+      "cpl": 3053,
+      "mensajes": 4657045
+    },
+    "consolidadoTotals": {
+      "inversion": 59600277.5,
+      "ingreso": 770193216,
+      "margen": 710592938.5,
+      "roi": 12.92,
+      "ventasActivas": 4778
+    }
+  },
+  {
     "key": "2026-10",
     "label": "Oct 2026",
     "closedAt": "2026-11-04T15:07:44.682Z",
